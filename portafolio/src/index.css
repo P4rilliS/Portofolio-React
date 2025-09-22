@@ -28,3 +28,13 @@
 .animacion-span {
   animation: animacionSpan 0.8s ease-out forwards
 }
+@keyframes vibrar {
+  0%   { transform: translateX(0); }
+  25%  { transform: translateX(-3px); }
+  50%  { transform: translateX(3px); }
+  75%  { transform: translateX(-3px); }
+  100% { transform: translateX(0); }
+}
+.vibrarIconos:hover {
+  animation: vibrar 0.3s linear infinite;
+}

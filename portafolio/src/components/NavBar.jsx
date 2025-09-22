@@ -11,7 +11,7 @@ function NavBar ( {display=`flex`} ) {
   return(
     <div>
       <nav className= {`${display} justify-between items-center py-4 px-6 bg-gray-800 text-white`}>
-        <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl text-orange-500">Portfolio</h1>
+        <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl text-orange-500">Portafolio</h1>
         <button 
           onClick={toggleMenu}
           className="md:hidden text-white text-3xl focus:outline-none z-101">
